@@ -19,7 +19,7 @@
 </br>
 </br>
   
-[ata](https://angelcest.atabook.org/)  ,  [prns.cc](https://pronouns.cc/@angelicest)  ,  [rentry](https://rentry.co/deadly2live)
+[ata](https://angelcest.atabook.org/)  ,  [prns.cc](https://pronouns.cc/@angelicest)  ,  [rentry](https://rentry.co/deadly2live) , [straw](https://angelicest.straw.page/)
 
 </br>
 
