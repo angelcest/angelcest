@@ -7,7 +7,7 @@
 <p align="center">Filo  -  American       ,       16 yo</p>
 
 <div align="center"> <  outlast  ,  the boys  ,  punisher  ,  cod  3 </div>
-<div align="center"> vasco  ,  rose  ,  seb  ,  han  ,  RILee  ,  dark  ♡ </div>
+<div align="center"> vasco  ,  rose  ,  larping larping , kahec gc  ♡ </div>
   
   </br>
   
